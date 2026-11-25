@@ -7,6 +7,7 @@
     <meta name="description" content="My WEB DEV140 portfolio showcasing my introduction and projects.">
     <title>Home | My WEB DEV140 Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -23,6 +24,7 @@
     </header>
 
     <main>
+        
         <section class="intro" id="introduction">
             <h1>Hi, I'm Hunter Pollock</h1>
             <p>
@@ -31,6 +33,12 @@
                 I learn web design and development.
             </p>
         </section>
+        <button
+            type="button"
+            id="toggle-projects"
+            aria-controls="interests"
+            aria-expanded="true"
+        >Hide Featured Projects</button>
 
         <section class="featured-projects" id="interests">
             <h2>Featured Projects</h2>
@@ -78,6 +86,42 @@
 
             </div>
         </section>
+        
+<section class="weather-section" aria-labelledby="weather-heading">
+    <h2 id="weather-heading">Live Weather</h2>
+    <p>Check the current weather in any city.</p>
+
+    <form id="weather-form">
+        <label for="weather-city">City name</label>
+        <input
+            type="text"
+            id="weather-city"
+            name="city"
+            placeholder="Enter a city"
+            required
+        >
+        <button type="submit">Get Weather</button>
+    </form>
+
+    <p id="weather-status" role="status" aria-live="polite">
+        Enter a city to see the current weather.
+    </p>
+
+    <div id="weather-results" aria-live="polite" hidden>
+        <h3 id="weather-location"></h3>
+        <p id="weather-condition"></p>
+        <p id="weather-temperature"></p>
+        <p id="weather-humidity"></p>
+        <p id="weather-wind"></p>
+    </div>
+
+    <p class="weather-credit">
+        Weather data by
+        <a href="https://open-meteo.com/" target="_blank"
+           rel="noopener noreferrer">Open-Meteo</a>
+    </p>
+</section>
+
     </main>
 
     <footer>

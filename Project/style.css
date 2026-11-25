@@ -605,3 +605,134 @@ button:focus-visible {
     place-items: center;
     background-color: #101010;
 }
+.form-error {
+    color: #e6c65c;
+    font-size: 14px;
+    margin: 5px 0 0;
+}
+
+.contact-form [aria-invalid="true"] {
+    border: 2px solid #e6c65c;
+}
+
+#form-status {
+    color: #e6c65c;
+    font-size: 14px;
+    margin: 0;
+}
+
+#toggle-projects {
+    display: block;
+    margin: 0 auto 25px;
+    padding: 10px 18px;
+    border: 1px solid #d4af37;
+    border-radius: 5px;
+    background-color: #d4af37;
+    color: #080808;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#toggle-projects:hover {
+    background-color: #e6c65c;
+}
+
+#toggle-projects:focus-visible,
+.contact-form button:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+[hidden] {
+    display: none !important;
+}
+/* LIVE WEATHER FEATURE */
+
+.weather-section {
+    margin: 30px 0;
+    padding: 24px;
+    border: 1px solid #d4af37;
+    border-radius: 7px;
+    background-color: #101010;
+}
+
+.weather-section h2,
+.weather-section h3 {
+    color: #d4af37;
+}
+
+#weather-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    max-width: 600px;
+}
+
+#weather-form label {
+    grid-column: 1 / -1;
+    color: #ffffff;
+}
+
+#weather-city {
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #777777;
+    border-radius: 5px;
+    background: #080808;
+    color: #ffffff;
+    font: inherit;
+}
+
+#weather-city:focus,
+#weather-form button:focus-visible {
+    outline: 2px solid #e6c65c;
+    outline-offset: 3px;
+}
+
+#weather-form button {
+    padding: 12px 18px;
+    border: 1px solid #d4af37;
+    border-radius: 5px;
+    background: #d4af37;
+    color: #080808;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#weather-form button:hover {
+    background: #e6c65c;
+}
+
+#weather-status {
+    margin-top: 18px;
+    color: #ffffff;
+}
+
+#weather-results {
+    margin-top: 20px;
+    padding: 18px;
+    border-left: 3px solid #d4af37;
+    background: #080808;
+}
+
+#weather-results p {
+    margin: 8px 0;
+    color: #ffffff;
+}
+
+.weather-credit {
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+    #weather-form {
+        grid-template-columns: 1fr;
+    }
+
+    #weather-form label {
+        grid-column: 1;
+    }
+}

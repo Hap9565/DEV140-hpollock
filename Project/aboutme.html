@@ -7,6 +7,7 @@
     <meta name="description" content="Learn about me and find contact information in my WEB DEV140 portfolio.">
     <title>About | My WEB DEV140 Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -74,52 +75,53 @@
                     </a>
                 </div>
 
-                <form class="contact-form" action="#" method="get">
+       <form 
+       class="contact-form" 
+       id="contact-form" 
+       action="https://formspree.io/f/xeagnpvw" 
+       method="POST" 
+       novalidate>
 
-                    <div>
-                        <label for="name">Your Name</label>
-                        <input
-                            type="text"
-                            id="name"
-                            name="name"
-                            autocomplete="name"
-                            required
-                            aria-describedby="name-help">
-                        <small id="name-help">
-                            Required field.
-                        </small>
-                    </div>
+    <div>
+        <label for="name">Your Name</label>
+        <input
+            type="text"
+            id="name"
+            name="name"
+            autocomplete="name"
+            required
+            aria-describedby="name-error">
+        <p id="name-error" class="form-error" aria-live="polite"></p>
+    </div>
 
-                    <div>
-                        <label for="email">Your Email</label>
-                        <input
-                            type="email"
-                            id="email"
-                            name="email"
-                            autocomplete="email"
-                            required
-                            aria-describedby="email-help">
-                        <small id="email-help">
-                            Enter a valid email address.
-                        </small>
-                    </div>
+    <div>
+        <label for="email">Your Email</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            required
+            aria-describedby="email-error">
+        <p id="email-error" class="form-error" aria-live="polite"></p>
+    </div>
 
-                    <div class="full-width">
-                        <label for="message">Your Message</label>
-                        <textarea
-                            id="message"
-                            name="message"
-                            rows="5"
-                            required
-                            aria-describedby="message-help"></textarea>
-                        <small id="message-help">
-                            Required field.
-                        </small>
-                    </div>
+    <div class="full-width">
+        <label for="message">Your Message</label>
+        <textarea
+            id="message"
+            name="message"
+            rows="5"
+            required
+            aria-describedby="message-error"></textarea>
+        <p id="message-error" class="form-error" aria-live="polite"></p>
+    </div>
 
-                    <button type="submit">Send Message</button>
+    <p id="form-status" class="full-width" aria-live="polite"></p>
 
-                </form>
+    <button type="submit">Send Message</button>
+
+</form>
             </section>
 
         </div>
