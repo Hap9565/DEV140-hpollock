@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An interactive technology portfolio with JavaScript and a weather API.">
+  <title>Tech Lab | Interactive Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <span class="brand-mark">T</span>
+      <span>TECH<span class="accent-text">LAB</span></span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#playground">Playground</a>
+      <a href="#weather">Weather API</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">STUDENT DEVELOPER • WEB DEV 140</p>
+
+        <h1>Curiosity builds<br>
+          <span class="accent-text">what's next.</span>
+        </h1>
+
+        <p class="hero-description">
+          Explore the building blocks of the web through interactive
+          JavaScript, modern CSS, and live weather data.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#playground">
+            Explore the playground ↘
+          </a>
+
+          <button class="button button-ghost" id="inspire-button" type="button">
+            Give me a spark ✦
+          </button>
+        </div>
+
+        <p id="inspiration-message" aria-live="polite">
+          Small experiments lead to big discoveries.
+        </p>
+      </div>
+
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="hero-core">
+          <span>&lt;/&gt;</span>
+        </div>
+
+        <div class="float-card card-top">
+          <span class="mini-icon">✦</span>
+          <div>
+            <strong>Build</strong>
+            <small>Try something new</small>
+          </div>
+        </div>
+
+        <div class="float-card card-bottom">
+          <span class="mini-icon green">✓</span>
+          <div>
+            <strong>Learn</strong>
+            <small>One step at a time</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap">
+      <div class="stat">
+        <strong>03</strong>
+        <span>Core web languages</span>
+      </div>
+
+      <div class="stat">
+        <strong>04+</strong>
+        <span>Interactive features</span>
+      </div>
+
+      <div class="stat">
+        <strong>01</strong>
+        <span>Live data API</span>
+      </div>
+
+      <div class="stat">
+        <strong>∞</strong>
+        <span>Things to learn</span>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="playground">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">INTERACTIVE WORKSHOP</p>
+          <h2>Make it <span class="accent-text">your own.</span></h2>
+        </div>
+
+        <p>
+          Use the controls below to see JavaScript update the page in real time.
+        </p>
+      </div>
+
+      <div class="playground-grid">
+
+        <article class="panel">
+          <div class="panel-top">
+            <span class="panel-number">01 / CONTENT</span>
+            <span class="panel-icon">✦</span>
+          </div>
+
+          <h3>A little inspiration</h3>
+
+          <p id="quote-text" class="quote-text" aria-live="polite">
+            "The secret of getting ahead is getting started."
+          </p>
+
+          <p class="muted" id="quote-author">
+            — Mark Twain (attributed)
+          </p>
+
+          <button class="button button-primary full-button"
+                  id="quote-button" type="button">
+            Show another thought ↗
+          </button>
+        </article>
+
+        <article class="panel">
+          <div class="panel-top">
+            <span class="panel-number">02 / LIVE STYLING</span>
+            <span class="panel-icon">◉</span>
+          </div>
+
+          <h3>Change the accent</h3>
+
+          <p class="muted">
+            Type a color name or hex code. The accent changes as you type.
+          </p>
+
+          <label for="accent-input">Accent color</label>
+
+          <div class="input-row">
+            <input id="accent-input"
+                   type="text"
+                   value="#a78bfa"
+                   placeholder="e.g. coral or #a78bfa">
+
+            <span id="color-swatch"></span>
+          </div>
+
+          <p id="color-feedback" class="input-feedback" aria-live="polite">
+            Current accent: violet
+          </p>
+
+          <div class="preset-colors">
+            <button class="color-preset"
+                    type="button"
+                    data-color="#a78bfa"
+                    aria-label="Violet"
+                    style="--swatch:#a78bfa"></button>
+
+            <button class="color-preset"
+                    type="button"
+                    data-color="#38bdf8"
+                    aria-label="Blue"
+                    style="--swatch:#38bdf8"></button>
+
+            <button class="color-preset"
+                    type="button"
+                    data-color="#34d399"
+                    aria-label="Green"
+                    style="--swatch:#34d399"></button>
+
+            <button class="color-preset"
+                    type="button"
+                    data-color="#fb7185"
+                    aria-label="Pink"
+                    style="--swatch:#fb7185"></button>
+
+            <button class="color-preset"
+                    type="button"
+                    data-color="#fbbf24"
+                    aria-label="Gold"
+                    style="--swatch:#fbbf24"></button>
+          </div>
+        </article>
+
+        <article class="panel list-panel">
+          <div class="panel-top">
+            <span class="panel-number">03 / DYNAMIC LIST</span>
+            <span class="panel-icon">☷</span>
+          </div>
+
+          <h3>My learning checklist</h3>
+
+          <p class="muted">
+            Add a goal, check it off, or remove it when you're done.
+          </p>
+
+          <form id="goal-form" class="goal-form">
+            <label class="sr-only" for="goal-input">
+              New learning goal
+            </label>
+
+            <input id="goal-input"
+                   type="text"
+                   maxlength="100"
+                   placeholder="Add a learning goal..."
+                   required>
+
+            <button class="button button-primary add-button"
+                    type="submit"
+                    aria-label="Add learning goal">+</button>
+          </form>
+
+          <ul class="goal-list" id="goal-list" aria-live="polite">
+            <li class="goal-item">
+              <label>
+                <input type="checkbox">
+                <span>Practice JavaScript events</span>
+              </label>
+              <button class="remove-goal"
+                      type="button"
+                      aria-label="Remove Practice JavaScript events">×</button>
+            </li>
+
+            <li class="goal-item">
+              <label>
+                <input type="checkbox">
+                <span>Explore a public API</span>
+              </label>
+              <button class="remove-goal"
+                      type="button"
+                      aria-label="Remove Explore a public API">×</button>
+            </li>
+
+            <li class="goal-item">
+              <label>
+                <input type="checkbox">
+                <span>Improve accessibility</span>
+              </label>
+              <button class="remove-goal"
+                      type="button"
+                      aria-label="Remove Improve accessibility">×</button>
+            </li>
+          </ul>
+
+          <p class="list-count" id="list-count">
+            0 of 3 goals complete
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="weather-section" id="weather">
+      <div class="section-wrap weather-layout">
+
+        <div class="weather-copy">
+          <p class="eyebrow">REAL-WORLD DATA</p>
+
+          <h2>Weather, <span class="accent-text">on demand.</span></h2>
+
+          <p>
+            Search for a city to retrieve current conditions and today's
+            forecast using a free weather API.
+          </p>
+
+          <div class="api-note">
+            <span class="api-pulse"></span>
+            Connected to a public weather API
+          </div>
+        </div>
+
+        <article class="weather-card">
+          <form id="weather-form" class="weather-search">
+            <label for="city-input">Find weather by city</label>
+
+            <div class="search-row">
+              <input id="city-input"
+                     type="text"
+                     value="Baton Rouge"
+                     placeholder="Enter a city..."
+                     required>
+
+              <button class="button button-primary" type="submit">
+                Search
+              </button>
+            </div>
+          </form>
+
+          <div id="weather-result"
+               class="weather-result"
+               aria-live="polite">
+            <div class="weather-placeholder">
+              <span class="weather-symbol">☀</span>
+              <div>
+                <h3>Ready when you are</h3>
+                <p>Search a city to load its latest weather.</p>
+              </div>
+            </div>
+          </div>
+
+          <p class="weather-attribution">
+            Weather data:
+            <a href="https://open-meteo.com/"
+               target="_blank"
+               rel="noopener noreferrer">Open-Meteo</a>
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section-wrap section-block about-section" id="about">
+      <div class="about-mark">&lt;TL /&gt;</div>
+
+      <div>
+        <p class="eyebrow">ABOUT THIS PROJECT</p>
+
+        <h2>Learn by <span class="accent-text">building.</span></h2>
+
+        <p>
+          This student project combines semantic HTML, responsive CSS,
+          JavaScript DOM manipulation, interactive buttons, live styling,
+          dynamic lists, and real API requests.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home">
+      <span class="brand-mark">T</span>
+      <span>TECH<span class="accent-text">LAB</span></span>
+    </a>
+
+    <p>Built with curiosity and a little bit of code.</p>
+
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </footer>
+
+</body>
+</html>
