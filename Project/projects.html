@@ -4,15 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore the projects in my WEB DEV140 portfolio.">
-    <title>Projects | My WEB DEV140 Portfolio</title>
+    <meta name="description" content="Explore my web development projects and coursework.">
+    <title>My Projects | DEV140 Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
-<body>
 
+<body>
     <header class="site-header">
-        <a class="logo" href="index.html" aria-label="Portfolio home">LOGO</a>
+        <a class="logo" href="index.html">My Portfolio</a>
 
         <nav aria-label="Main navigation">
             <ul>
@@ -26,66 +25,86 @@
     <main class="projects-main">
         <h1>My Projects</h1>
 
-        <div class="project-grid">
+        <p>
+            Welcome to my portfolio! Here are three websites
+            I have created while learning web development.
+        </p>
 
+        <section class="project-grid" aria-label="Portfolio projects">
+
+            <!-- Project 1 -->
             <article class="project-card">
-                <div class="project-image" role="img"
-                     aria-label="Placeholder for Project One image">
-                    Project Image
+                <div class="project-image">
+                  <img src="images/Website One.png" alt="Desktop screenshot of the Website One project webpage, featuring a clean layout with navigation, project content, and the visible heading Website One" loading="lazy">
+                
                 </div>
-                <h2>Project One</h2>
+
+                <h2>Website One</h2>
+
                 <p>
-                    A brief description of this project and what
-                    it involves.
+                    One of my web development projects, demonstrating
+                    my growing skills in HTML and website structure.
                 </p>
-                <span class="project-link" aria-hidden="true"></span>
+
+                <a class="project-link"
+                   href="https://hap9565.github.io/DEV140-hpollock/Homework/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="View Website One in a new tab">
+                    View Website →
+                </a>
             </article>
 
+            <!-- Project 2 -->
             <article class="project-card">
-                <div class="project-image" role="img"
-                     aria-label="Placeholder for Project Two image">
-                    Project Image
+                <div class="project-image">
+                    <img src="images/Homework 7.png" alt="Desktop view of the Homework 7 project webpage, showing its main content and navigation within a clean course-project layout" loading="lazy">
                 </div>
-                <h2>Project Two</h2>
+
+                <h2>Homework 7</h2>
+
                 <p>
-                    A brief description of this project and what
-                    it involves.
+                    A web development assignment showcasing my
+                    progress in building and organizing web pages.
                 </p>
-                <span class="project-link" aria-hidden="true"></span>
+
+                <a class="project-link"
+                   href="https://hap9565.github.io/DEV140-hpollock/Homework%207/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="View Homework Seven in a new tab">
+                    View Website →
+                </a>
             </article>
 
+            <!-- Project 3 -->
             <article class="project-card">
-                <div class="project-image" role="img"
-                     aria-label="Placeholder for Project Three image">
-                    Project Image
+                <div class="project-image">
+                    <img src="images/Homework 8.png" alt="Desktop screenshot of the Homework 8 project webpage, showing its main content and navigation within a clean course-project layout" loading="lazy">
                 </div>
-                <h2>Project Three</h2>
+
+                <h2>Homework 8</h2>
+
                 <p>
-                    A brief description of this project and what
-                    it involves.
+                    Another web development project demonstrating
+                    my continued learning and technical development.
                 </p>
-                <span class="project-link" aria-hidden="true"></span>
+
+                <a class="project-link"
+                   href="https://hap9565.github.io/DEV140-hpollock/homework%208/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="View Homework Eight in a new tab">
+                    View Website →
+                </a>
             </article>
 
-            <article class="project-card">
-                <div class="project-image" role="img"
-                     aria-label="Placeholder for Project Four image">
-                    Project Image
-                </div>
-                <h2>Project Four</h2>
-                <p>
-                    A brief description of this project and what
-                    it involves.
-                </p>
-                <span class="project-link" aria-hidden="true"></span>
-            </article>
-
-        </div>
+        </section>
     </main>
 
     <footer>
         <p>&copy; 2026 Hunter Pollock. All rights reserved.</p>
     </footer>
-
 </body>
 </html>
+
